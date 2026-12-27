@@ -12,25 +12,25 @@
   resolved "https://registry.npmjs.org/@adobe/css-tools/-/css-tools-4.4.4.tgz"
   integrity sha512-Elp+iwUx5rN5+Y8xLt5/GRoG20WGoDCQ/1Fb+1LiGtvwbDavuSk0jhD/eZdckHAuzcDzccnkv+rEjyWfRx18gg==
 
-"@axa-fr/oidc-client-service-worker@7.18.5":
-  version "7.18.5"
-  resolved "https://registry.npmjs.org/@axa-fr/oidc-client-service-worker/-/oidc-client-service-worker-7.18.5.tgz"
-  integrity sha512-O3FKWRlsmNrmtN9jtRn76eaRmqaPkzE50Crs+NZm/clr07cBGvRTKOyrdVzZQetk/Z6jWJx8TYmM10yiI2cxhA==
+"@axa-fr/oidc-client-service-worker@7.31.6":
+  version "7.31.6"
+  resolved "https://registry.yarnpkg.com/@axa-fr/oidc-client-service-worker/-/oidc-client-service-worker-7.31.6.tgz#231183bac39f7fcc0bb8a95fad5ec88027d5fb25"
+  integrity sha512-lKRccpRo6oGALxwbKtmM0qyh/ymgCZ9li2Yb8FUj5EDy2zuFUUf2TeccY96ShTd+hOKw37VwiPqDbhqUpv50QA==
 
-"@axa-fr/oidc-client@7.18.5":
-  version "7.18.5"
-  resolved "https://registry.npmjs.org/@axa-fr/oidc-client/-/oidc-client-7.18.5.tgz"
-  integrity sha512-OagIEe/fHH1l5SGDv7Fx3xyTPAOnqzNfLQW1+Y2S5pfP77oopby+n8Mhc/0eJifrrmVonQ+epb8WxmN73OQL4A==
+"@axa-fr/oidc-client@7.31.6":
+  version "7.31.6"
+  resolved "https://registry.yarnpkg.com/@axa-fr/oidc-client/-/oidc-client-7.31.6.tgz#f6f53dcc913da0a09a1f8bf6497f7fbd7f4827bb"
+  integrity sha512-p1JwvSUrnz982Is8mEHfSNDK6ZE19NcYyiw1nnnGwlTIe6iHYIE705tdVH/yfWb0unfyvgDEnQrn6bJD6RjLFA==
   dependencies:
-    "@axa-fr/oidc-client-service-worker" "7.18.5"
+    "@axa-fr/oidc-client-service-worker" "7.31.6"
 
-"@axa-fr/react-oidc@^7.18.5":
-  version "7.18.5"
-  resolved "https://registry.npmjs.org/@axa-fr/react-oidc/-/react-oidc-7.18.5.tgz"
-  integrity sha512-+lJfIau1MeFId3tpZOdMHCN/zZY4FL5mAZi6yu96uH7P8quQxW0KMbdig2ScgTbk/VxmuKUR5zrktQipPECPXA==
+"@axa-fr/react-oidc@^7.31.6":
+  version "7.31.6"
+  resolved "https://registry.yarnpkg.com/@axa-fr/react-oidc/-/react-oidc-7.31.6.tgz#d60e21736c6f1dd2ff422ce1f2430711b4f68de7"
+  integrity sha512-oLC+omZkDNkLA6wGkhdyQTlBNJldoujfVA/qn+QLYXJUK+/hAMa2C0o10ioWsEi8rfcDs0xFweZuHeAB9h/tZQ==
   dependencies:
-    "@axa-fr/oidc-client" "7.18.5"
-    "@axa-fr/oidc-client-service-worker" "7.18.5"
+    "@axa-fr/oidc-client" "7.31.6"
+    "@axa-fr/oidc-client-service-worker" "7.31.6"
 
 "@babel/code-frame@^7.0.0", "@babel/code-frame@^7.27.1":
   version "7.27.1"
@@ -738,7 +738,7 @@
 
 "@parcel/watcher-linux-x64-musl@2.5.1":
   version "2.5.1"
-  resolved "https://registry.yarnpkg.com/@parcel/watcher-linux-x64-musl/-/watcher-linux-x64-musl-2.5.1.tgz#277b346b05db54f55657301dd77bdf99d63606ee"
+  resolved "https://registry.npmjs.org/@parcel/watcher-linux-x64-musl/-/watcher-linux-x64-musl-2.5.1.tgz"
   integrity sha512-n0E2EQbatQ3bXhcH2D1XIAANAcTZkQICBPVaxMeaCVBtOpBZpWJuf7LwyWPSBDITb7In8mqQgJ7gH8CILCURXg==
 
 "@parcel/watcher-win32-arm64@2.5.1":
@@ -877,7 +877,7 @@
 
 "@rollup/rollup-linux-x64-musl@4.54.0":
   version "4.54.0"
-  resolved "https://registry.yarnpkg.com/@rollup/rollup-linux-x64-musl/-/rollup-linux-x64-musl-4.54.0.tgz#810134b4a9d0d88576938f2eed38999a653814a1"
+  resolved "https://registry.npmjs.org/@rollup/rollup-linux-x64-musl/-/rollup-linux-x64-musl-4.54.0.tgz"
   integrity sha512-JzQmb38ATzHjxlPHuTH6tE7ojnMKM2kYNzt44LO/jJi8BpceEC8QuXYA908n8r3CNuG/B3BV8VR3Hi1rYtmPiw==
 
 "@rollup/rollup-openharmony-arm64@4.54.0":
@@ -922,9 +922,9 @@
     picocolors "^1.1.1"
     redent "^3.0.0"
 
-"@testing-library/react@^16.3.1":
+"@testing-library/react@^16.3.0":
   version "16.3.1"
-  resolved "https://registry.yarnpkg.com/@testing-library/react/-/react-16.3.1.tgz#60a9f1f6a930399d9e41b506a8bf68dbf4831fe8"
+  resolved "https://registry.npmjs.org/@testing-library/react/-/react-16.3.1.tgz"
   integrity sha512-gr4KtAWqIOQoucWYD/f6ki+j5chXfcPc74Col/6poTyqTmn7zRmodWahWRCp8tYd+GMqBonw6hstNzqjbs6gjw==
   dependencies:
     "@babel/runtime" "^7.12.5"
